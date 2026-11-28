@@ -39,6 +39,11 @@ _LEVEL_PATTERNS: tuple[tuple[str, tuple[re.Pattern[str], ...]], ...] = (
             re.compile(r"\b(?:read|reviewed) and edited by a human\b", re.IGNORECASE),
             re.compile(r"\b(?:does not|do not|don.t) accept\b[^.]*\b(?:vibe cod|ai slop)", re.IGNORECASE),
             re.compile(r"\buse ai to reply to\b", re.IGNORECASE),
+            re.compile(r"\bnever have an? agents? (?:create|open|submit)\b", re.IGNORECASE),
+            re.compile(
+                r"\bai[- ]written (?:issues|pull requests|prs)\b[^.]*\bnot (?:acceptable|accepted|allowed)\b",
+                re.IGNORECASE,
+            ),
         ),
     ),
     (

@@ -74,6 +74,8 @@ def test_wrapped_sentence_across_lines() -> None:
         "## Never let an LLM speak for you",
         "- All comments and issues should be written in your own voice",
         "description, a review reply, a code change) gets read and edited by a human before it goes out.",
+        "4. NEVER have an agent create issues and pull requests.",
+        "2. AI written code is acceptable. AI written issues and pull requests are not acceptable.",
     ],
 )
 def test_rules_that_need_a_human(sentence: str) -> None:

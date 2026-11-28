@@ -1,0 +1,23 @@
+repos = [
+  "srl-labs/containerlab",
+  "secdev/scapy",
+  "netbox-community/netbox",
+  "docker/compose",
+  "caronc/apprise",
+  "louislam/uptime-kuma",
+  "nicolargo/glances",
+  "mitmproxy/mitmproxy",
+  "ollama/ollama",
+  "n8n-io/n8n",
+  "repowise-dev/repowise",
+  "pandas-dev/pandas",
+  "yt-dlp/yt-dlp",
+  "astropy/astropy",
+]
+
+[filters]
+max_comments = 3
+max_age_days = 90
+min_body_chars = 300
+min_external_authors = 2
+max_median_merge_days = 14.0

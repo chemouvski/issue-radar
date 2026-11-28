@@ -1,0 +1,40 @@
+# Repositories shown on the published dashboard. Edit and push to change it.
+repos = [
+  "srl-labs/containerlab",
+  "secdev/scapy",
+  "netbox-community/netbox",
+  "caronc/apprise",
+  "mitmproxy/mitmproxy",
+  "nicolargo/glances",
+  "henrygd/beszel",
+  "binwiederhier/ntfy",
+  "juanfont/headscale",
+  "sshuttle/sshuttle",
+  "fatedier/frp",
+  "AdguardTeam/AdGuardHome",
+  "gethomepage/homepage",
+  "louislam/uptime-kuma",
+  "ollama/ollama",
+  "mostlygeek/llama-swap",
+  "aaif-goose/goose",
+  "anomalyco/opencode",
+  "n8n-io/n8n",
+  "esphome/esphome",
+  "home-assistant/core",
+  "LizardByte/Sunshine",
+  "fastfetch-cli/fastfetch",
+  "version-fox/vfox",
+  "docker/compose",
+  "repowise-dev/repowise",
+  "Jeffallan/claude-skills",
+  "astropy/astropy",
+  "pandas-dev/pandas",
+  "yt-dlp/yt-dlp",
+]
+
+[filters]
+max_comments = 3
+max_age_days = 120
+min_body_chars = 400
+min_external_authors = 3
+max_median_merge_days = 7.0

@@ -2,6 +2,10 @@
 
 `issue-radar` watches a configured list of GitHub repositories and surfaces open issues that are likely to be workable: unassigned, without an open or merged pull request, not claimed in recent comments, sufficiently described, in repositories that merge external contributions, and annotated with the repository's AI contribution policy.
 
+**Live dashboard:** https://chemouvski.github.io/issue-radar/
+
+It is rebuilt twice a day by `.github/workflows/publish.yml` from the repositories in `watchlist.toml`, using the workflow's own `GITHUB_TOKEN`. To run your own, fork the repository, edit `watchlist.toml` and set Pages to deploy from GitHub Actions.
+
 ## Why
 
 Maintainers enforce very different rules on AI-assisted contributions, ranging from outright bans to disclosure requirements. Meanwhile, open issues are often already claimed in comments or linked to an open pull request. Checking repositories manually wastes both contributor and maintainer time.
